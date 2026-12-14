@@ -4,24 +4,19 @@
   "description": "Reusable prompt pack derived from the ai_content_studio capability.",
   "prompts": [
     {
-      "name": "script_generation",
-      "template": "Write a detailed YouTube video script on the topic: {script_topic}",
-      "use_case": "YouTube creators seeking to automate video content production"
+      "name": "script_generation_prompt",
+      "template": "Write a detailed and engaging video script about the topic: {topic}, using a {tone} tone and approximately {length} words.",
+      "use_case": "Content creators automating YouTube video production"
     },
     {
-      "name": "voiceover_generation",
-      "template": "Generate a natural-sounding voiceover audio for the following script: {generated_script}",
-      "use_case": "Marketing teams needing to produce video content at scale"
+      "name": "voiceover_synthesis_prompt",
+      "template": "Generate a clear and natural voiceover audio for the following script: {script_text}, with voice type {voice_type}.",
+      "use_case": "Marketers generating promotional videos hands-free"
     },
     {
-      "name": "video_creation",
-      "template": "Create a video combining this voiceover audio and the following visual assets: {video_assets}",
-      "use_case": "Businesses automating explainer or promotional video generation"
-    },
-    {
-      "name": "upload_video",
-      "template": "Upload the video titled '{video_title}' to YouTube using the provided credentials.",
-      "use_case": "Content creators wanting hands-free channel growth automation"
+      "name": "video_upload_description_prompt",
+      "template": "Upload a video titled '{title}' with description '{description}', tags [{tags}], and privacy setting '{privacy}'.",
+      "use_case": "Educators creating lecture or tutorial videos rapidly"
     }
   ],
   "metadata": {

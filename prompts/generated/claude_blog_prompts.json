@@ -1,0 +1,31 @@
+{
+  "name": "claude_blog_prompts",
+  "source_skill": "claude_blog",
+  "description": "Reusable prompt pack derived from the claude_blog capability.",
+  "prompts": [
+    {
+      "name": "generate_blog_post",
+      "template": "Write a detailed, answer-first blog post on the topic: {topic} using current reputable sources.",
+      "use_case": "Automated generation of SEO-optimized blog posts for marketing or informational websites"
+    },
+    {
+      "name": "review_blog_post",
+      "template": "Review the blog post content and provide a quality score out of 100.",
+      "use_case": "Creation of AI-driven answer-first content to improve Google and AI assistant search rankings"
+    },
+    {
+      "name": "apply_blog_command",
+      "template": "Execute the blog command: {command} on the current draft of the blog post.",
+      "use_case": "Content teams seeking multi-agent workflows to enforce quality control via scoring and delivery gates"
+    },
+    {
+      "name": "finalize_delivery",
+      "template": "Confirm if the blog post passes all five delivery gates and is ready to ship.",
+      "use_case": "Bloggers and marketers wanting command-based control over blog writing and publishing processes"
+    }
+  ],
+  "metadata": {
+    "repo_url": "https://github.com/AgriciDaniel/claude-blog",
+    "generated_from": "claude_blog"
+  }
+}

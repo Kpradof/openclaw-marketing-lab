@@ -1,154 +1,135 @@
 {
   "name": "aaron_marketing_skills",
   "type": "repository_derived_skill",
-  "description": "A comprehensive AI-driven marketing capability delivering 120 distinct marketing skill modules that function as a plugin, portable staff, or an 8-bot team. It spans seven key marketing disciplines—narrative, SEO/GEO, social, email, paid media, influencer marketing, and product launch—and integrates 8 auditing gates (TALE, CORE-EEAT, CITE, ECHO, SEND, ROAS, STAR, RAMP) to evaluate and optimize marketing effectiveness and compliance on one contract.",
+  "description": "An AI-driven marketing skills suite providing 120 marketing capabilities across 7 disciplines—narrative, SEO/GEO, social, email, paid, influencer, and launch—operable as a plugin, portable skills set, or an 8-bot team, with integrated 8-stage auditor gates for quality assessment and optimization.",
   "triggers": [
-    "seven",
-    "tale",
-    "modules",
-    "marketing",
-    "eeat",
-    "media",
-    "seo",
-    "send",
-    "optimize",
-    "star",
-    "compliance",
-    "disciplines",
-    "bot",
-    "key",
-    "skill",
-    "social",
-    "120",
-    "capability",
-    "delivering",
-    "influencer",
-    "comprehensive",
-    "effectiveness",
-    "launch",
-    "gates",
-    "narrative",
-    "integrates",
-    "geo",
-    "auditing",
-    "team",
-    "plugin",
-    "portable",
-    "evaluate",
-    "roas",
-    "core",
-    "contract",
-    "email",
     "aaron_marketing_skills",
-    "distinct",
+    "operable",
     "driven",
-    "cite",
-    "paid",
-    "product",
-    "echo",
-    "function",
-    "staff",
-    "spans",
-    "ramp",
+    "across",
+    "stage",
     "8",
-    "one",
-    "ai"
+    "gates",
+    "capabilities",
+    "email",
+    "integrated",
+    "providing",
+    "ai",
+    "quality",
+    "marketing",
+    "portable",
+    "team",
+    "narrative",
+    "skills",
+    "120",
+    "seo",
+    "disciplines",
+    "geo",
+    "assessment",
+    "bot",
+    "auditor",
+    "optimization",
+    "influencer",
+    "7",
+    "set",
+    "suite",
+    "launch",
+    "paid",
+    "plugin",
+    "social"
   ],
   "inputs": [
     {
       "name": "marketing_goal",
       "type": "string",
-      "description": "The primary marketing objective or campaign goal to be achieved."
+      "description": "The primary marketing objective or campaign focus."
     },
     {
-      "name": "audience_data",
+      "name": "target_audience_profile",
       "type": "object",
-      "description": "Information about the target audience including demographics, interests, and behaviors."
+      "description": "Demographic, geographic, and behavioral data defining the target audience."
     },
     {
-      "name": "content_assets",
-      "type": "array",
-      "description": "Collection of marketing content such as text, images, videos, or URLs to be used or analyzed."
+      "name": "content_data",
+      "type": "string",
+      "description": "Marketing content or copy to be optimized or analyzed."
     },
     {
-      "name": "channel_parameters",
+      "name": "campaign_parameters",
       "type": "object",
-      "description": "Settings and preferences specific to marketing channels like social platforms, email lists, paid ad settings, or influencer criteria."
+      "description": "Details such as budget, timeline, and channels for the marketing campaign."
     },
     {
-      "name": "audit_criteria",
-      "type": "array",
-      "description": "List of auditing gates to apply for quality, compliance, and performance checks."
+      "name": "audit_stage",
+      "type": "string",
+      "description": "Selected auditor gate name to apply for quality and performance assessment (e.g., TALE, CORE-EEAT, etc.)."
     }
   ],
   "outputs": [
     {
-      "name": "marketing_strategy",
-      "type": "object",
-      "description": "A tailored marketing plan covering seven disciplines including narrative structure, SEO, social engagement, email sequencing, paid media strategy, influencer collaboration, and launch planning."
+      "name": "skill_recommendations",
+      "type": "array",
+      "description": "Recommended marketing skills or tactics suitable for the input goal and audience."
     },
     {
-      "name": "audit_reports",
+      "name": "content_optimization",
+      "type": "string",
+      "description": "Improved marketing copy or strategies refined by AI based on input data."
+    },
+    {
+      "name": "audit_report",
       "type": "object",
-      "description": "Detailed evaluations per auditing gate with actionable recommendations for improving marketing content and execution."
+      "description": "Evaluation results from one or more auditor gates providing detailed feedback on marketing effectiveness and compliance."
     },
     {
       "name": "performance_metrics",
       "type": "object",
-      "description": "Key Performance Indicators (KPIs) such as reach, engagement, ROAS (Return On Ad Spend), conversion rates, and sentiment analysis."
-    },
-    {
-      "name": "content_recommendations",
-      "type": "array",
-      "description": "Suggestions for optimizing marketing messages, targeting, or channel use based on analysis and audit results."
+      "description": "Key performance indicators such as ROAS, reach, engagement, and conversion tracked or predicted."
     }
   ],
   "steps": [
-    "Define marketing goals and target audience parameters.",
-    "Input or generate marketing content assets tied to seven marketing disciplines.",
-    "Apply 120 marketing skills as modular AI agents to develop strategies for narrative, SEO/GEO, social, email, paid ads, influencer marketing, and launch.",
-    "Run content and strategy through 8 auditing gates (TALE, CORE-EEAT, CITE, ECHO, SEND, ROAS, STAR, RAMP) to validate quality, compliance, and effectiveness.",
-    "Generate audit reports with suggested improvements and content recommendations.",
-    "Analyze performance metrics and adjust marketing strategy iteratively.",
-    "Deliver a comprehensive marketing plan and execution framework on a contractual basis."
+    "Define the marketing goal and target audience parameters",
+    "Select appropriate marketing discipline skills or use all 7 disciplines",
+    "Input existing content or campaign data for enhancement or creation",
+    "Run content and strategy through one or more auditor gates for quality control",
+    "Generate optimized marketing outputs and recommendations",
+    "Integrate audit feedback to refine campaign strategy continuously"
   ],
   "use_cases": [
-    "Developing multi-channel marketing campaigns integrating AI-driven insights.",
-    "Scaling marketing operations with AI-powered modular skill bots working across disciplines.",
-    "Quality assurance and compliance auditing for marketing content.",
-    "Optimizing campaign performance via data-driven AI insights and audits.",
-    "Managing influencer marketing and paid ad strategies in a unified AI system.",
-    "Launching new products with a coordinated narrative and marketing team simulation."
+    "Deploying a comprehensive AI-driven marketing strategy across multiple channels",
+    "Automating quality assurance for marketing content with multi-stage auditor gates",
+    "Scaling marketing operations by combining multiple AI skill bots as a team",
+    "Performing SEO/GEO and narrative enhancement for digital campaigns",
+    "Launching and monitoring influencer campaigns with real-time AI insights"
   ],
   "patterns": [
-    "Multi-disciplinary marketing skill modularization",
-    "AI-powered auditing gates for content quality and compliance",
-    "Contract-based integrated marketing team simulation",
-    "Sequential narrative and content optimization",
-    "Cross-channel campaign orchestration and analytics",
-    "Performance-driven iterative content improvement"
+    "Modular AI skill bots specialized by marketing discipline",
+    "Multi-stage audit gating for continuous quality assurance",
+    "Cross-disciplinary marketing workflow integration",
+    "Portable plugin architecture for embedding marketing skills",
+    "Use of specialized auditor gates: TALE, CORE-EEAT, CITE, ECHO, SEND, ROAS, STAR, RAMP"
   ],
   "prompt_templates": [
     {
-      "name": "generate_strategy",
-      "template": "Create a marketing strategy targeting {audience_data} to achieve {marketing_goal} using all seven disciplines."
+      "name": "skill_recommendation_prompt",
+      "template": "Given marketing goal: {marketing_goal} and target audience: {target_audience_profile}, recommend relevant marketing skills."
     },
     {
-      "name": "audit_content",
-      "template": "Evaluate the following marketing content against the audit gates: {audit_criteria} and provide improvement suggestions."
+      "name": "content_optimization_prompt",
+      "template": "Optimize the following marketing content for {campaign_parameters}: {content_data}"
     },
     {
-      "name": "performance_report",
-      "template": "Generate a performance report analyzing metrics from the latest campaign focused on {marketing_goal}."
+      "name": "audit_gate_prompt",
+      "template": "Apply the {audit_stage} auditor gate to evaluate this marketing campaign data: {content_data}"
     },
     {
-      "name": "optimize_channel",
-      "template": "Recommend optimizations for the {channel_parameters} channel based on recent campaign outcomes."
+      "name": "performance_metric_request",
+      "template": "Provide predicted performance metrics for this marketing campaign given: {campaign_parameters} and {content_data}"
     }
   ],
   "metadata": {
     "language": "unknown",
-    "stars": 2734,
+    "stars": 3265,
     "repo_url": "https://github.com/aaron-he-zhu/aaron-marketing-skills"
   },
   "source": {

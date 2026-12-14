@@ -1,0 +1,9 @@
+{
+  "name": "claude_blog_workflow",
+  "skill_name": "claude_blog",
+  "steps": [
+    "analyze_repository_metadata",
+    "extract_reusable_patterns",
+    "map_patterns_to_marketing_use_cases"
+  ]
+}
