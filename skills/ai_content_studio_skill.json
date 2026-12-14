@@ -1,121 +1,124 @@
 {
   "name": "ai_content_studio",
   "type": "repository_derived_skill",
-  "description": "An open-source AI-powered tool that automates content creation and publishing by writing scripts, generating voiceovers, creating videos, and uploading them automatically to support hands-free YouTube channel growth.",
+  "description": "A fully automated AI-driven tool that writes scripts, generates voiceovers, creates videos, and uploads them to YouTube, enabling hands-free content creation and growth.",
   "triggers": [
-    "powered",
-    "writing",
-    "creation",
-    "growth",
     "youtube",
+    "enabling",
+    "creates",
+    "fully",
+    "driven",
     "free",
-    "publishing",
-    "support",
-    "tool",
-    "open",
-    "videos",
-    "ai_content_studio",
-    "content",
-    "creating",
-    "generating",
+    "generates",
+    "ai",
+    "creation",
     "voiceovers",
-    "uploading",
-    "automatically",
-    "them",
-    "scripts",
-    "channel",
-    "source",
+    "ai_content_studio",
     "hands",
-    "automates",
-    "ai"
+    "scripts",
+    "content",
+    "writes",
+    "videos",
+    "them",
+    "tool",
+    "uploads",
+    "growth",
+    "automated"
   ],
   "inputs": [
     {
-      "name": "script_topic",
+      "name": "topic",
       "type": "string",
-      "description": "Topic or keyword to generate the video script about."
+      "description": "The subject or theme for the content script generation."
     },
     {
-      "name": "voiceover_settings",
+      "name": "script_parameters",
       "type": "object",
-      "description": "Parameters for voiceover generation such as language, voice type, and speed."
+      "description": "Optional settings and preferences for generating the script such as tone, length, style."
+    },
+    {
+      "name": "voiceover_preferences",
+      "type": "object",
+      "description": "Settings for voice synthesis including voice type, language, speed, and style."
     },
     {
       "name": "video_assets",
-      "type": "list",
-      "description": "Images, clips, or other media assets to be included or referenced in video creation (optional)."
+      "type": "array",
+      "description": "Optional external media inputs like images or video clips to include in the generated video."
     },
     {
       "name": "upload_credentials",
       "type": "object",
-      "description": "Authentication details required to upload the video automatically to YouTube."
+      "description": "Authentication data for YouTube API to enable automatic upload."
+    },
+    {
+      "name": "upload_metadata",
+      "type": "object",
+      "description": "Video metadata such as title, description, tags, and privacy settings for YouTube upload."
     }
   ],
   "outputs": [
     {
-      "name": "generated_script",
+      "name": "script_text",
       "type": "string",
-      "description": "AI-generated script text for the video."
+      "description": "AI-generated script based on the input topic."
     },
     {
       "name": "voiceover_audio",
-      "type": "audio file",
-      "description": "Synthesized voiceover audio file based on the generated script."
+      "type": "file",
+      "description": "Synthesized voiceover audio file created from the script."
     },
     {
-      "name": "final_video",
-      "type": "video file",
-      "description": "Created video file combining the script, voiceover, and visuals."
+      "name": "video_file",
+      "type": "file",
+      "description": "Final video file combining visual elements and voiceover."
     },
     {
       "name": "upload_status",
       "type": "string",
-      "description": "Confirmation or error message regarding the automatic upload of the video to YouTube."
+      "description": "Result/status message of the video upload process to YouTube."
     }
   ],
   "steps": [
-    "Input a topic or keyword for content generation",
-    "Generate the complete video script using AI models",
-    "Create a voiceover audio track from the script with TTS technology",
-    "Assemble the video by combining voiceover, script, and optional visual assets",
-    "Automatically upload the final video to YouTube using stored credentials",
-    "Receive and log confirmation of successful upload or handle errors"
+    "User inputs a topic or theme for content creation",
+    "AI model generates a detailed script based on the topic",
+    "Script is converted into a voiceover audio using TTS technology",
+    "Generated voiceover and optional visual assets are combined to create the video",
+    "Video metadata is prepared for YouTube upload",
+    "Video is automatically uploaded to the user’s YouTube channel via API",
+    "Return upload status and links to the created content"
   ],
   "use_cases": [
-    "YouTube creators seeking to automate video content production",
-    "Marketing teams needing to produce video content at scale",
-    "Businesses automating explainer or promotional video generation",
-    "Content creators wanting hands-free channel growth automation",
-    "Educational content producers streamlining video lesson creation"
+    "Content creators automating YouTube video production",
+    "Marketers generating promotional videos hands-free",
+    "Educators creating lecture or tutorial videos rapidly",
+    "Businesses scaling video content without dedicated production teams",
+    "Social media managers automating video publishing workflows"
   ],
   "patterns": [
-    "AI script generation from topic keywords",
-    "Text-to-speech synthesis for voiceover creation",
-    "Automated video assembly from audio, script, and media assets",
-    "Automated content upload to YouTube via API integration",
-    "End-to-end content pipeline for hands-free channel growth"
+    "AI-driven script generation from plain text prompts",
+    "Text-to-speech voiceover synthesis",
+    "Video creation by combining generated scripts, voiceover, and multimedia",
+    "Automated upload to YouTube via API",
+    "End-to-end content creation pipeline integration"
   ],
   "prompt_templates": [
     {
-      "name": "script_generation",
-      "template": "Write a detailed YouTube video script on the topic: {script_topic}"
+      "name": "script_generation_prompt",
+      "template": "Write a detailed and engaging video script about the topic: {topic}, using a {tone} tone and approximately {length} words."
     },
     {
-      "name": "voiceover_generation",
-      "template": "Generate a natural-sounding voiceover audio for the following script: {generated_script}"
+      "name": "voiceover_synthesis_prompt",
+      "template": "Generate a clear and natural voiceover audio for the following script: {script_text}, with voice type {voice_type}."
     },
     {
-      "name": "video_creation",
-      "template": "Create a video combining this voiceover audio and the following visual assets: {video_assets}"
-    },
-    {
-      "name": "upload_video",
-      "template": "Upload the video titled '{video_title}' to YouTube using the provided credentials."
+      "name": "video_upload_description_prompt",
+      "template": "Upload a video titled '{title}' with description '{description}', tags [{tags}], and privacy setting '{privacy}'."
     }
   ],
   "metadata": {
     "language": "unknown",
-    "stars": 769,
+    "stars": 1044,
     "repo_url": "https://github.com/naqashafzal/AI-Content-Studio"
   },
   "source": {

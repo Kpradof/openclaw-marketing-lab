@@ -1,0 +1,90 @@
+{
+  "name": "claude-blog",
+  "description": "A free, open source blog writer powered by Claude Code that researches current sources, generates answer-first blog posts optimized for Google and AI, independently reviews each post with a score out of 100, and ensures quality by passing through five delivery gates before publishing.",
+  "inputs": [
+    {
+      "name": "topic",
+      "type": "string",
+      "description": "The subject or theme for the blog post to be researched and written."
+    },
+    {
+      "name": "source_data",
+      "type": "list",
+      "description": "Current and relevant source materials or URLs to be researched for content generation."
+    },
+    {
+      "name": "commands",
+      "type": "string",
+      "description": "Instructions or blog commands from the available set of 30 /blog commands to guide writing or post-processing."
+    },
+    {
+      "name": "input_prompt",
+      "type": "string",
+      "description": "User prompt or query used to initiate or customize blog post generation."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "blog_post",
+      "type": "string",
+      "description": "Generated answer-first blog post content optimized for SEO and AI answers."
+    },
+    {
+      "name": "review_score",
+      "type": "integer",
+      "description": "Independent reviewer score for the blog post, rated out of 100."
+    },
+    {
+      "name": "delivery_status",
+      "type": "boolean",
+      "description": "Indicates whether the blog post has passed all five delivery quality gates for publication."
+    }
+  ],
+  "patterns": [
+    "Answer-first content generation for optimized SEO and AI response",
+    "Independent quality review with scoring system",
+    "Multi-agent collaboration with 5 agents managing separate writing and review tasks",
+    "Use of delivery gates to ensure content quality and readiness",
+    "Command-based flexible blogging through 30+ /blog commands",
+    "Integration of real-time or current source research into content creation"
+  ],
+  "steps": [
+    "Receive topic and/or user prompt as input",
+    "Research current and reliable sources related to the topic",
+    "Generate answer-first blog post content through AI-powered writing",
+    "Apply a set of 30 /blog commands as needed to guide or refine writing",
+    "One or more of the 5 agents review and score the blog post independently out of 100",
+    "Ensure the post passes through five delivery gates validating content quality",
+    "After successful validation, finalize and ship the blog post for publication"
+  ],
+  "use_cases": [
+    "Automated generation of SEO-optimized blog posts for marketing or informational websites",
+    "Creation of AI-driven answer-first content to improve Google and AI assistant search rankings",
+    "Content teams seeking multi-agent workflows to enforce quality control via scoring and delivery gates",
+    "Bloggers and marketers wanting command-based control over blog writing and publishing processes",
+    "Researchers or editors aiming to ensure content accuracy by integrating vetted current sources"
+  ],
+  "prompt_templates": [
+    {
+      "name": "generate_blog_post",
+      "template": "Write a detailed, answer-first blog post on the topic: {topic} using current reputable sources."
+    },
+    {
+      "name": "review_blog_post",
+      "template": "Review the blog post content and provide a quality score out of 100."
+    },
+    {
+      "name": "apply_blog_command",
+      "template": "Execute the blog command: {command} on the current draft of the blog post."
+    },
+    {
+      "name": "finalize_delivery",
+      "template": "Confirm if the blog post passes all five delivery gates and is ready to ship."
+    }
+  ],
+  "metadata": {
+    "language": "unknown",
+    "stars": 3097,
+    "repo_url": "https://github.com/AgriciDaniel/claude-blog"
+  }
+}

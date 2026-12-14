@@ -1,152 +1,139 @@
 {
   "name": "alwrity",
   "type": "repository_derived_skill",
-  "description": "An AI-first digital marketing platform providing capabilities for content strategy and planning, multimodal content generation, publishing, analytics, AI-driven SEO, and social account management.",
+  "description": "An AI-first digital marketing platform that enables content strategy and planning, multimodal content generation, publishing, analytics, AI-powered SEO, and social account management within a unified Marketing OS.",
   "triggers": [
-    "providing",
-    "generation",
-    "seo",
-    "content",
-    "social",
-    "ai",
-    "driven",
-    "strategy",
-    "multimodal",
-    "capabilities",
-    "marketing",
-    "first",
+    "unified",
     "alwrity",
-    "platform",
+    "generation",
     "analytics",
-    "management",
-    "planning",
+    "powered",
+    "ai",
+    "marketing",
+    "platform",
+    "within",
+    "multimodal",
     "digital",
+    "seo",
+    "os",
+    "planning",
+    "enables",
+    "content",
+    "strategy",
+    "account",
     "publishing",
-    "account"
+    "first",
+    "social",
+    "management"
   ],
   "inputs": [
     {
-      "name": "content_strategy_parameters",
-      "type": "object",
-      "description": "Parameters defining goals, target audience, keywords, and campaign objectives for AI-driven content strategy and planning."
+      "name": "content_plan_requirements",
+      "type": "structured data / string",
+      "description": "Requirements or goals for AI-driven content strategy and planning."
     },
     {
-      "name": "content_requests",
-      "type": "object",
-      "description": "Requests specifying type (text, image, video), theme, style, and length for multimodal content generation."
+      "name": "multimodal_content_inputs",
+      "type": "text, image, video, or other media",
+      "description": "Inputs for generating various types of marketing content multimodally."
     },
     {
-      "name": "social_account_credentials",
-      "type": "object",
-      "description": "Authentication and connection details for managing and connecting social media accounts."
+      "name": "social_accounts_credentials",
+      "type": "authentication tokens / OAuth credentials",
+      "description": "Credentials required to connect and manage social media accounts."
     },
     {
-      "name": "published_content_data",
-      "type": "object",
-      "description": "Content metadata and status updates for publication workflows and scheduling."
+      "name": "publishing_schedule",
+      "type": "time/date metadata",
+      "description": "Scheduling details for publishing content across platforms."
     },
     {
-      "name": "analytics_query_parameters",
-      "type": "object",
-      "description": "Parameters defining metrics, date ranges, channels, and reports for marketing analytics and insights."
-    },
-    {
-      "name": "seo_keywords_and_content",
-      "type": "object",
-      "description": "SEO keywords, competitor data, and content inputs for AI-powered SEO optimization."
+      "name": "seo_parameters",
+      "type": "keywords, URLs, metadata",
+      "description": "SEO-focused inputs to optimize content and marketing reach."
     }
   ],
   "outputs": [
     {
       "name": "content_strategy_plan",
-      "type": "object",
-      "description": "A structured content strategy outlining topics, posting schedule, and channel recommendations."
+      "type": "document / structured plan",
+      "description": "AI-generated content strategy and marketing plan."
     },
     {
       "name": "generated_content",
-      "type": "multimodal content",
-      "description": "AI-generated content including text, images, videos, and multimedia assets."
+      "type": "multimodal content (text, images, video, etc.)",
+      "description": "AI-created marketing content ready for publication."
     },
     {
-      "name": "publish_status",
-      "type": "object",
-      "description": "Status updates and confirmations regarding content publishing on social or digital channels."
+      "name": "publishing_status",
+      "type": "status reports",
+      "description": "Feedback on content publishing across connected social accounts."
     },
     {
       "name": "analytics_reports",
-      "type": "object",
-      "description": "Insights, performance metrics, and analytic reports related to marketing campaigns and content effectiveness."
+      "type": "dashboard data / reports",
+      "description": "Insights and analytics derived from marketing campaigns and content performance."
     },
     {
       "name": "seo_recommendations",
-      "type": "object",
-      "description": "AI-driven SEO suggestions and optimizations to improve search engine rankings."
-    },
-    {
-      "name": "social_account_management_status",
-      "type": "object",
-      "description": "Feedback and status information about connections and management of social media accounts."
+      "type": "list / document",
+      "description": "AI-driven SEO suggestions for content and webpages."
     }
   ],
   "steps": [
-    "Define marketing goals and target audience in content strategy parameters.",
-    "Use AI modules to generate a content strategy plan based on input parameters.",
-    "Request multimodal content generation from AI using specified themes and formats.",
-    "Manage and connect social media accounts via the platform for content publishing.",
-    "Publish generated content to selected digital and social channels.",
-    "Collect and analyze marketing and campaign data to produce analytics reports.",
-    "Apply AI-driven SEO optimization suggestions to published or planned content.",
-    "Monitor social account statuses and manage publishing schedules accordingly."
+    "Define marketing goals and content strategy requirements",
+    "Use AI models to generate content plans and strategies",
+    "Create multimodal marketing content leveraging AI generation",
+    "Connect and authenticate social media accounts for publishing",
+    "Schedule and publish content automatically across platforms",
+    "Collect and analyze campaign analytics and engagement data",
+    "Apply AI-driven SEO techniques to optimize content visibility",
+    "Iterate strategy and content based on analytics and SEO feedback"
   ],
   "use_cases": [
-    "Automated digital marketing strategy development for businesses and agencies.",
-    "Creating diverse marketing materials such as blog posts, social media posts, videos, and images using AI.",
-    "Scheduling and managing publishing across multiple social media platforms.",
-    "Tracking campaign performance and generating actionable marketing analytics reports.",
-    "Implementing AI-powered SEO improvements to enhance online content visibility.",
-    "Centralized management of multiple social media accounts and campaigns."
+    "Developing comprehensive AI-driven digital marketing campaigns",
+    "Generating diverse marketing content including articles, images, and videos",
+    "Managing and publishing content across multiple social media accounts seamlessly",
+    "Tracking marketing performance via analytics dashboards",
+    "Optimizing web content for search engine ranking using AI-based SEO features"
   ],
   "patterns": [
     "AI-driven content strategy formulation",
-    "Multimodal content generation (text, image, video)",
+    "Multimodal content generation including text and media",
     "Automated content publishing workflows",
-    "Real-time marketing analytics and reporting",
-    "AI-enhanced SEO keyword and content optimization",
-    "Social account connection and orchestration"
+    "Integrated social media account management",
+    "Real-time analytics and feedback loops",
+    "AI SEO optimization techniques"
   ],
   "prompt_templates": [
     {
-      "name": "content_strategy",
-      "template": "Create a content strategy plan targeting {target_audience} with a focus on {primary_goals} using keywords {keywords_list}."
+      "name": "content_strategy_prompt",
+      "template": "Generate a detailed digital marketing content strategy focused on {industry} to achieve {goals} within {timeframe}."
     },
     {
-      "name": "generate_multimodal_content",
-      "template": "Generate a {content_type} about {topic} with a {style} style and length of {length}."
+      "name": "multimodal_content_generation_prompt",
+      "template": "Create marketing content including text, images, and video assets about {topic} targeting {audience}."
     },
     {
-      "name": "publish_content",
-      "template": "Publish the content titled '{content_title}' to {social_platforms} on {scheduled_date}."
+      "name": "seo_optimization_prompt",
+      "template": "Analyze the following content for SEO improvement opportunities based on keywords {keywords}: {content}."
     },
     {
-      "name": "request_analytics_report",
-      "template": "Provide analytics report for campaigns between {start_date} and {end_date} focusing on {metrics}."
+      "name": "analytics_report_request",
+      "template": "Provide a detailed analytics report on the campaign performance for {campaign_name} from {start_date} to {end_date}."
     },
     {
-      "name": "seo_optimization",
-      "template": "Suggest SEO improvements for the content about {topic} focusing on keywords {keywords_list}."
-    },
-    {
-      "name": "connect_social_account",
-      "template": "Connect and authenticate social media account for platform {platform_name} with credentials {credentials}."
+      "name": "social_account_connect_prompt",
+      "template": "Connect to social media accounts using provided credentials to enable automated content publishing."
     }
   ],
   "metadata": {
     "language": "unknown",
-    "stars": 1046,
-    "repo_url": "https://github.com/AJaySi/ALwrity"
+    "stars": 1239,
+    "repo_url": "https://github.com/ALwrity/ALwrity"
   },
   "source": {
     "repo_name": "ALwrity",
-    "repo_url": "https://github.com/AJaySi/ALwrity"
+    "repo_url": "https://github.com/ALwrity/ALwrity"
   }
 }

@@ -4,24 +4,24 @@
   "description": "Reusable prompt pack derived from the aaron_marketing_skills capability.",
   "prompts": [
     {
-      "name": "generate_strategy",
-      "template": "Create a marketing strategy targeting {audience_data} to achieve {marketing_goal} using all seven disciplines.",
-      "use_case": "Developing multi-channel marketing campaigns integrating AI-driven insights."
+      "name": "skill_recommendation_prompt",
+      "template": "Given marketing goal: {marketing_goal} and target audience: {target_audience_profile}, recommend relevant marketing skills.",
+      "use_case": "Deploying a comprehensive AI-driven marketing strategy across multiple channels"
     },
     {
-      "name": "audit_content",
-      "template": "Evaluate the following marketing content against the audit gates: {audit_criteria} and provide improvement suggestions.",
-      "use_case": "Scaling marketing operations with AI-powered modular skill bots working across disciplines."
+      "name": "content_optimization_prompt",
+      "template": "Optimize the following marketing content for {campaign_parameters}: {content_data}",
+      "use_case": "Automating quality assurance for marketing content with multi-stage auditor gates"
     },
     {
-      "name": "performance_report",
-      "template": "Generate a performance report analyzing metrics from the latest campaign focused on {marketing_goal}.",
-      "use_case": "Quality assurance and compliance auditing for marketing content."
+      "name": "audit_gate_prompt",
+      "template": "Apply the {audit_stage} auditor gate to evaluate this marketing campaign data: {content_data}",
+      "use_case": "Scaling marketing operations by combining multiple AI skill bots as a team"
     },
     {
-      "name": "optimize_channel",
-      "template": "Recommend optimizations for the {channel_parameters} channel based on recent campaign outcomes.",
-      "use_case": "Optimizing campaign performance via data-driven AI insights and audits."
+      "name": "performance_metric_request",
+      "template": "Provide predicted performance metrics for this marketing campaign given: {campaign_parameters} and {content_data}",
+      "use_case": "Performing SEO/GEO and narrative enhancement for digital campaigns"
     }
   ],
   "metadata": {

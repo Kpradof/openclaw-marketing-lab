@@ -4,38 +4,33 @@
   "description": "Reusable prompt pack derived from the alwrity capability.",
   "prompts": [
     {
-      "name": "content_strategy",
-      "template": "Create a content strategy plan targeting {target_audience} with a focus on {primary_goals} using keywords {keywords_list}.",
-      "use_case": "Automated digital marketing strategy development for businesses and agencies."
+      "name": "content_strategy_prompt",
+      "template": "Generate a detailed digital marketing content strategy focused on {industry} to achieve {goals} within {timeframe}.",
+      "use_case": "Developing comprehensive AI-driven digital marketing campaigns"
     },
     {
-      "name": "generate_multimodal_content",
-      "template": "Generate a {content_type} about {topic} with a {style} style and length of {length}.",
-      "use_case": "Creating diverse marketing materials such as blog posts, social media posts, videos, and images using AI."
+      "name": "multimodal_content_generation_prompt",
+      "template": "Create marketing content including text, images, and video assets about {topic} targeting {audience}.",
+      "use_case": "Generating diverse marketing content including articles, images, and videos"
     },
     {
-      "name": "publish_content",
-      "template": "Publish the content titled '{content_title}' to {social_platforms} on {scheduled_date}.",
-      "use_case": "Scheduling and managing publishing across multiple social media platforms."
+      "name": "seo_optimization_prompt",
+      "template": "Analyze the following content for SEO improvement opportunities based on keywords {keywords}: {content}.",
+      "use_case": "Managing and publishing content across multiple social media accounts seamlessly"
     },
     {
-      "name": "request_analytics_report",
-      "template": "Provide analytics report for campaigns between {start_date} and {end_date} focusing on {metrics}.",
-      "use_case": "Tracking campaign performance and generating actionable marketing analytics reports."
+      "name": "analytics_report_request",
+      "template": "Provide a detailed analytics report on the campaign performance for {campaign_name} from {start_date} to {end_date}.",
+      "use_case": "Tracking marketing performance via analytics dashboards"
     },
     {
-      "name": "seo_optimization",
-      "template": "Suggest SEO improvements for the content about {topic} focusing on keywords {keywords_list}.",
-      "use_case": "Implementing AI-powered SEO improvements to enhance online content visibility."
-    },
-    {
-      "name": "connect_social_account",
-      "template": "Connect and authenticate social media account for platform {platform_name} with credentials {credentials}.",
-      "use_case": "Centralized management of multiple social media accounts and campaigns."
+      "name": "social_account_connect_prompt",
+      "template": "Connect to social media accounts using provided credentials to enable automated content publishing.",
+      "use_case": "Optimizing web content for search engine ranking using AI-based SEO features"
     }
   ],
   "metadata": {
-    "repo_url": "https://github.com/AJaySi/ALwrity",
+    "repo_url": "https://github.com/ALwrity/ALwrity",
     "generated_from": "alwrity"
   }
 }

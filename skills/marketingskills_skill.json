@@ -1,112 +1,122 @@
 {
   "name": "marketingskills",
   "type": "repository_derived_skill",
-  "description": "Provides marketing-related skills and capabilities for AI agents and Claude Code, encompassing CRO, copywriting, SEO, analytics, and growth engineering techniques to optimize digital marketing efforts.",
+  "description": "Provides marketing expertise and capabilities tailored for Claude Code and AI agents, including conversion rate optimization (CRO), copywriting, SEO, analytics, and growth engineering to enhance marketing performance.",
   "triggers": [
-    "marketing",
-    "growth",
-    "provides",
-    "analytics",
-    "seo",
-    "techniques",
-    "optimize",
-    "code",
-    "efforts",
-    "digital",
-    "cro",
-    "skills",
-    "engineering",
-    "marketingskills",
-    "capabilities",
-    "related",
-    "copywriting",
     "claude",
+    "enhance",
+    "analytics",
+    "capabilities",
+    "including",
     "ai",
-    "encompassing",
-    "agents"
+    "rate",
+    "engineering",
+    "marketing",
+    "conversion",
+    "cro",
+    "code",
+    "marketingskills",
+    "seo",
+    "tailored",
+    "agents",
+    "copywriting",
+    "performance",
+    "expertise",
+    "optimization",
+    "growth",
+    "provides"
   ],
   "inputs": [
     {
-      "name": "marketing_content",
+      "name": "marketing_goal",
       "type": "string",
-      "description": "Text or content related to marketing campaigns to be optimized or generated."
+      "description": "The specific marketing objective or problem to address, e.g., increase conversions or improve SEO rankings."
+    },
+    {
+      "name": "target_audience",
+      "type": "string",
+      "description": "Description of the target customer segment or buyer persona."
+    },
+    {
+      "name": "content_data",
+      "type": "string",
+      "description": "Existing copy, website content, or marketing materials for analysis or enhancement."
+    },
+    {
+      "name": "seo_keywords",
+      "type": "list<string>",
+      "description": "List of SEO keywords or phrases relevant to the marketing campaign."
     },
     {
       "name": "analytics_data",
       "type": "object",
-      "description": "Structured data containing metrics from marketing campaigns for analysis and optimization."
-    },
-    {
-      "name": "seo_keywords",
-      "type": "list[string]",
-      "description": "List of relevant keywords to be targeted for SEO optimization."
-    },
-    {
-      "name": "growth_objectives",
-      "type": "string",
-      "description": "Description of strategic goals for growth engineering and marketing."
+      "description": "Performance metrics and analytics data from marketing campaigns or web traffic."
     }
   ],
   "outputs": [
     {
-      "name": "optimized_content",
+      "name": "optimized_copy",
       "type": "string",
-      "description": "Marketing copy or campaign content enhanced for conversions and SEO."
+      "description": "High-quality, conversion-focused marketing copy tailored to the target audience."
     },
     {
-      "name": "performance_report",
-      "type": "object",
-      "description": "Analysis results and insights from marketing analytics data."
+      "name": "seo_improvements",
+      "type": "list<string>",
+      "description": "Recommendations and implemented SEO optimizations for content or web pages."
     },
     {
       "name": "growth_strategy",
-      "type": "string",
-      "description": "Recommended steps and tactics for growth engineering based on inputs."
+      "type": "object",
+      "description": "A structured growth engineering plan including tactics and key performance indicators (KPIs)."
+    },
+    {
+      "name": "analytics_report",
+      "type": "object",
+      "description": "Summarized insights and actionable recommendations based on marketing analytics."
     }
   ],
   "steps": [
-    "Input marketing content, keywords, analytics data, and growth goals",
-    "Analyze campaign data for performance and optimization opportunities",
-    "Apply SEO techniques to enhance content visibility",
-    "Generate or refine marketing copy to improve conversion rates",
-    "Develop actionable growth strategies based on data and objectives",
-    "Output optimized content, actionable reports, and growth plans"
+    "Define the marketing goal and target audience.",
+    "Analyze existing content and analytics data.",
+    "Generate or optimize copy with CRO and SEO best practices.",
+    "Formulate growth strategies based on data insights and marketing trends.",
+    "Implement recommended changes and monitor results for continuous improvement."
   ],
   "use_cases": [
-    "Automated generation of SEO-optimized marketing copy for AI agents",
-    "Data-driven conversion rate optimization for digital campaigns",
-    "Analytical insights production for marketing performance evaluation",
-    "Strategic growth engineering assistance for startups and businesses",
-    "Supporting AI marketing assistants with specialized domain skills"
+    "Enhancing website copy to boost conversion rates.",
+    "Optimizing blog articles for search engine visibility.",
+    "Developing data-driven growth hacking campaigns.",
+    "Creating reports and insights from marketing analytics.",
+    "Automating marketing content creation tailored for AI agents."
   ],
   "patterns": [
-    "Conversion Rate Optimization (CRO) testing and refinement",
-    "SEO keyword integration and content enhancement",
-    "Data-driven marketing analytics",
-    "Growth hacking and engineering best practices",
-    "AI-driven copywriting and campaign generation"
+    "Conversion rate optimization (CRO) frameworks",
+    "SEO keyword integration and content structuring",
+    "Copywriting templates for engaging marketing content",
+    "Analytics-driven iterative marketing improvements",
+    "Growth hacking techniques and experimentation cycles"
   ],
   "prompt_templates": [
     {
+      "name": "copywriting_prompt",
+      "template": "Write a {tone} marketing copy targeting {target_audience} focusing on {product_feature} to achieve {marketing_goal}."
+    },
+    {
       "name": "seo_optimization_prompt",
-      "template": "Optimize the following marketing content for SEO using these keywords: {seo_keywords}. Content: {marketing_content}"
+      "template": "Optimize the following content using these SEO keywords: {seo_keywords}, aiming to improve search rankings for {target_audience}."
     },
     {
-      "name": "conversion_rate_optimization_prompt",
-      "template": "Suggest improvements to increase conversion rates in this campaign content: {marketing_content}. Include CRO best practices."
-    },
-    {
-      "name": "analytics_reporting_prompt",
-      "template": "Analyze this marketing analytics data and generate a performance report: {analytics_data}"
+      "name": "analytics_insights_prompt",
+      "template": "Analyze this marketing performance data: {analytics_data} and provide insights and recommendations to enhance {marketing_goal}."
     },
     {
       "name": "growth_strategy_prompt",
-      "template": "Develop a growth engineering strategy based on these business objectives: {growth_objectives}"
+      "template": "Develop a growth engineering plan that targets {target_audience}, leveraging data insights and CRO techniques to achieve {marketing_goal}."
     }
   ],
   "metadata": {
     "language": "unknown",
-    "stars": 47360,
+    "stars": 66177,
     "repo_url": "https://github.com/coreyhaines31/marketingskills"
   },
   "source": {
